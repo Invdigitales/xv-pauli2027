@@ -178,15 +178,10 @@ display: block;
   color: #2c4a66;
   margin-bottom: 40px;
   font-family: "Aboreto", system-ui;
+  margin-top: 3%;
 }
 
-.subtitulo {
-  font-size: 30px;
-  color: #8aa3b5;
-  margin-top: 30px;
-  margin-bottom: 5px;
-  font-family: "Aboreto", system-ui;
-}
+
 
 /* TEXTO */
 .texto {
@@ -426,6 +421,7 @@ body {
   letter-spacing: 3px;
   color: #2c4a66;
   margin-bottom: 30px;
+   font-weight: 500;
 }
 
 /* ICONO */
@@ -636,6 +632,7 @@ display: block;
   font-size: 18px;
   color: #4a6a85;
   margin-bottom: 40px;
+   font-weight: 500;
 }
 
 /* Icono */
@@ -894,6 +891,11 @@ margin-left:-15% ;
   background-size:30%;
   background-color: #e9fdfd;
 
+}
+
+.estrella{
+  width: 30%;
+  margin-top: -20%;
 }
 .parrafo3{
   text-align: center;
