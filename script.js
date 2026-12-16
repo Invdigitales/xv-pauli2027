@@ -69,7 +69,7 @@ function diaEventoAhora () {
       icon: 'success',
       html:
         'INGRESÁ' +
-        '<iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses!2sar!4v1774965528920!5m2!1ses!2sar!6m8!1m7!1sC3HPgjQZT1qjVmcqokkuVw!2m2!1d-33.15530880692818!2d-62.85555713253889!3f252.11990488527778!4f6.559659852124497!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>',
+        '<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.762894525351!2d-62.859108824598636!3d-33.154754982429715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95ceca937a688ea1%3A0x14e6cc1447208af!2sSan%20Mart%C3%ADn%20148%2C%20X2657%20Laborde%2C%20C%C3%B3rdoba!5e1!3m2!1ses!2sar!4v1797380938098!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
         
         
     })

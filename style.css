@@ -273,11 +273,42 @@ body {
 .contenedor-fotos {
   display: flex;
   justify-content: center;
-  gap: 30px;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 15%;
+}
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
   flex-wrap: wrap;
   margin-top: 15%;
 }
 
+.tarjeta {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  width: 280px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.tarjeta img {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.tarjeta.horizontal {
+  width: 610px; /* 280 + 50 + 280 para alinearse con dos tarjetas verticales */
+}
+
+.tarjeta.horizontal img {
+  height: 260px;
+}
 /* TARJETAS */
 .card {
   background-color: #e1e4e6;
@@ -657,7 +688,7 @@ body {
 }
 
  .instagram img{
-    width: 10%;
+    width: 50%;
     display: block;
   margin: 0 auto;
     margin-top: -3%;
